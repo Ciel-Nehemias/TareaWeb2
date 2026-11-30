@@ -1,0 +1,78 @@
+.padre {
+    background-color: rgb(189, 204, 204);
+    margin: 10px;
+    padding: 5px;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 6fr 4fr;
+    grid-template-rows: 0.5fr 0.3fr 4fr 0.5fr;
+    grid-template-areas:
+        "c1 c1"
+        "c2 c2"
+        "c3 c4"
+        "c5 c5";
+}
+.c1 {
+    background-color: rgb(222, 143, 143);
+    grid-area: c1;
+    color: rgb(7, 31, 32);
+    border-radius: 20px;
+}
+
+.c2 {
+    background-color: rgb(22, 66, 44);
+    grid-area: c2;
+    border-radius: 20px;
+}
+
+.c3 {
+    background-color: rgb(15, 42, 32);
+    grid-area: c3;
+    color: azure;
+    border-radius: 20px;
+}
+
+.c4 {
+    background-color: rgb(115, 28, 36);
+    grid-area: c4;
+    color: blanchedalmond;
+    border-radius: 20px;
+}
+.c4 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.c4 li {
+    list-style: none;
+}
+
+.c4 a {
+    text-decoration: none;
+    color: rgb(45, 250, 250);
+}
+
+.c5 {
+    background-color: rgb(22, 66, 44);
+    grid-area: c5;
+    border-radius: 20px;
+}
+.redes-lista a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: azure;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+.icono-red {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.Comen{
+    color: rgb(228, 216, 87);
+}
