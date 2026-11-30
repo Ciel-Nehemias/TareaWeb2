@@ -10,25 +10,25 @@ function Redes() {
         <ul className="redes-lista">
             <li>
             <a href="https://github.com/" target="_blank" rel="noreferrer">
-                <img src="./public/github.webp" alt="GitHub" className="icono-red" />
+                <img src="/github.webp" alt="GitHub" className="icono-red" />
                 <span>GitHub</span>
             </a>
             </li><br/>
             <li>
             <a href="https://instagram.com/" target="_blank" rel="noreferrer">
-                <img src="./public/instagram.webp" alt="Instagram" className="icono-red" />
+                <img src="/instagram.webp" alt="Instagram" className="icono-red" />
                 <span>Instagram</span>
             </a>
             </li><br/>
             <li>
             <a href="https://facebook.com/" target="_blank" rel="noreferrer">
-                <img src="./public/facebook.webp" alt="Facebook" className="icono-red" />
+                <img src="/facebook.webp" alt="Facebook" className="icono-red" />
                 <span>Facebook</span>
             </a>
             </li><br/>
             <li>
             <a href="https://youtube.com/" target="_blank" rel="noreferrer">
-                <img src="./public/you_tube.webp" alt="YouTube" className="icono-red" />
+                <img src="/you_tube.webp" alt="YouTube" className="icono-red" />
                 <span>YouTube</span>
             </a>
             </li><br/>

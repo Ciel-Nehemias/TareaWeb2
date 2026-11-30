@@ -14,7 +14,7 @@ function Principal()
             </div>
             <div className="c3">
                 <div className="card" style={{ width: "18rem" }}>
-                    <img src="./public/imag8.webp" className="card-img-top" alt="..." width={"250px"} height={"250px"} />
+                    <img src="/imag8.webp" className="card-img-top" alt="..." width={"250px"} height={"250px"} />
                     <div className="card-body">
                         <h5 className="card-title">Mi Cartilla</h5>
                         <p className="card-text">
@@ -25,7 +25,7 @@ function Principal()
                 </div>
                 <br/>
                 <div className="card" style={{ width: "18rem" }}>
-                    <img src="./public/imag9.webp" className="card-img-top" alt="..." width={"250px"} height={"250px"}/>
+                    <img src="/imag9.webp" className="card-img-top" alt="..." width={"250px"} height={"250px"}/>
                     <div className="card-body">
                         <h5 className="card-title">Mi Cartilla</h5>
                         <p className="card-text">

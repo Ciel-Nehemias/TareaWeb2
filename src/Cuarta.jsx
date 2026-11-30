@@ -24,7 +24,7 @@ function Cuarta()
                         {encendido ? "Apagar" : "Encender"}
                     </button>
                 </div>
-                <img src="./public/imag5.webp" alt="" /><br/>
+                <img src="/imag5.webp" alt="" /><br/>
                 <br/>
                 <p>FELICES FIESTAS !!!</p>
             </div>

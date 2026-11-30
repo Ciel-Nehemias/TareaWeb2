@@ -14,7 +14,7 @@ function Navidad()
             </div>
             <div className="c3">
                 <h1>FELIZ NAVIDAD</h1>
-                <img src="./public/imag8.webp" alt="" />
+                <img src="/imag8.webp" alt="" />
                 <h2>HISTORIA DE NAVIDAD</h2>
                 <p>Origen real: Nació de San Nicolás de Mira, un obispo generoso del siglo III–IV conocido por ayudar en secreto a personas necesitadas.<br/>
                     Transformación en Europa: Su fama creció con los siglos y se mezcló con tradiciones invernales y figuras como Sinterklaas.<br/>

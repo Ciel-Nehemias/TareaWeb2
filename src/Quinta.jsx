@@ -15,7 +15,7 @@ function Quinta()
             </div>
             <div className="c3">
                 <h1>"¡Feliz Navidad y Próspero Año Nuevo!"</h1>
-                <img src="./public/imag7.webp" alt="" />
+                <img src="/imag7.webp" alt="" />
                 <p>Que esta Navidad llene tu hogar de paz, salud y momentos sencillos pero inolvidables. Gracias por estar siempre ahí, hoy y cada día. ¡Feliz Navidad!
                     No hace falta que todo sea perfecto para que esta noche sea especial. Te deseo descanso, alegría compartida y un cierre de año lleno de calma. ¡Felices fiestas!</p>
                     <br />

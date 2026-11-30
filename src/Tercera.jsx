@@ -16,22 +16,22 @@ function Tercera()
                 <div className="container text-center">
                     <div className="row">
                         <div className="col">
-                        <img src="./public/Imag1.webp" alt="" height={"250px"} width={"250px"}/>
+                        <img src="/Imag1.webp" alt="" height={"250px"} width={"250px"}/>
                         </div>
                         <div className="col">
-                        <img src="./public/imag2.webp" alt="" height={"250px"} width={"250px"}/>
+                        <img src="/imag2.webp" alt="" height={"250px"} width={"250px"}/>
                         </div>
                         <div className="col">
-                        <img src="./public/imag3.webp" alt="" height={"250px"} width={"250px"}/>
+                        <img src="/imag3.webp" alt="" height={"250px"} width={"250px"}/>
                         </div>
                         <div className="col">
-                        <img src="./public/imag4.webp" alt="" height={"250px"} width={"250px"}/>
+                        <img src="/imag4.webp" alt="" height={"250px"} width={"250px"}/>
                         </div>
                         <div className="col">
-                        <img src="./public/imag5.webp" alt="" height={"250px"} width={"250px"}/>
+                        <img src="/imag5.webp" alt="" height={"250px"} width={"250px"}/>
                         </div>
                         <div className="col">
-                        <img src="./public/imag6.webp" alt="" height={"250px"} width={"250px"}/>
+                        <img src="/imag6.webp" alt="" height={"250px"} width={"250px"}/>
                         </div>
                     </div>
                 </div>
